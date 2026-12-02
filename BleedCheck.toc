@@ -1,0 +1,8 @@
+## Interface: 16001
+## Title: BleedCheck
+## Notes: Learns and warns which NPCs are immune to Feral Druid bleeds.
+## Author: You
+## Version: 1.0.0
+## SavedVariables: BleedCheckDB
+
+BleedCheck.lua
